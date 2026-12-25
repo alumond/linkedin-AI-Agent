@@ -1,8 +1,8 @@
 {
-  "brief": "assets/briefs/project_screenshot_tracing-essential-medicine-supply-decisions-from-raw-csv-uploads-to-ve.json",
+  "brief": "assets/briefs/project_screenshot_tracing-how-supply-inventory-data-moves-from-raw-files-to-verified-dis.json",
   "candidate": {
     "category": "portfolio",
-    "content_key": "https://github.com/alumond/medflow-africa::workflow::four-file-csv-import-balance-validation-risk-prediction-redistribution-review-and-report-export",
+    "content_key": "https://github.com/alumond/medflow-africa::workflow::four-file-versioned-csv-import-with-automated-validation-and-quarantine",
     "evidence_score": 1,
     "novelty_score": 1,
     "practical_value_score": 1,
@@ -56,8 +56,8 @@
         "url": "https://github.com/alumond/medflow-africa/blob/main/docs/screenshots/01-district-overview.png"
       }
     ],
-    "summary": "Operating supply chains safely requires moving from raw files to verified choices without bypassing human oversight. The medflow-africa project implements a structured workflow where importing four separate CSV files validates inventory balances, checks safety stock policies, and isolates data quality errors before any predictive step runs. Once the data passes verification, the system calculates 7-, 14-, and 30-day stock-out risks and proposes expiry-safe redistribution options across facilities. Reviewers can accept, edit, or reject each proposed transfer with mandatory notes rather than trusting automated execution blindly. Finally, the workflow compiles a thirteen-section supply brief and separate escalation draft for manual review. This multi-step process ensures that automated forecasting remains strictly accountable to human operators.",
-    "topic": "Tracing essential medicine supply decisions from raw CSV uploads to verified action briefs"
+    "summary": "When operational teams upload CSV files for district supply monitoring, the system first parses four distinct records covering facilities, medicines, inventory balances, and pending orders. Each upload undergoes strict checks for date formats, numeric thresholds, and reference integrity against established schemas. Records that fail these validation checks are immediately quarantined into a downloadable error file while protecting the existing dataset from corruption. This automated handoff ensures that analytics teams never inspect half-imported or malformed inventory figures. The verified dataset then populates the district overview and risk models without requiring live connections to facility databases.",
+    "topic": "Tracing how supply inventory data moves from raw files to verified district insights"
   },
   "citations": [
     {
@@ -81,32 +81,32 @@
       "url": "https://github.com/alumond/medflow-africa/blob/main/docs/screenshots/01-district-overview.png"
     }
   ],
-  "created_at": "2026-12-17T07:33:47.261418+00:00",
+  "created_at": "2026-12-25T07:29:10.256020+00:00",
   "draft": {
-    "alt_text": "District overview screen of the Medflow Africa application displaying inventory status and district supply metrics.",
-    "body": "Managing essential supply chains safely requires moving from raw files to verified choices without bypassing human oversight. The medflow africa project implements a structured workflow where importing four separate CSV files validates inventory balances, checks safety stock policies, and isolates data quality errors before any predictive step runs.\n\nOnce the data passes verification, the system calculates short-term stock-out risks and proposes expiry-safe redistribution options across facilities. Reviewers can accept, edit, or reject each proposed transfer with mandatory notes rather than trusting automated execution blindly.\n\nFinally, the workflow compiles a thirteen-section supply brief and separate escalation draft for manual review. This multi-step process ensures that automated forecasting remains strictly accountable to human operators.\n\nExplore the implementation details and source repository at https://github.com/alumond/medflow-africa.",
+    "alt_text": "Screenshot of the MedFlow Africa district overview dashboard displaying supply monitoring metrics and stock-out risk indicators.",
+    "body": "Operational teams managing regional supply chains often upload raw spreadsheet files containing facility records, medicine inventories, and pending replenishment orders. Without strict quality checks, unverified uploads can corrupt operational databases and compromise downstream reporting across the entire network.\n\nMedFlow Africa implements an automated validation pipeline that parses four distinct input files and checks every record against established schemas, expected date formats, and numeric thresholds.\n\nFiles failing these checks are immediately diverted into a downloadable rejection log while protecting the existing active dataset from partial imports or formatting errors. This validation step ensures that business intelligence dashboards and risk models evaluate clean, consistent inputs without requiring direct database connections to operational facilities.\n\nOperations leaders reviewing district metrics can inspect verified balances and track stock-out probabilities knowing the underlying data has passed automated integrity checks. Review the implementation details and public repository at https://github.com/alumond/medflow-africa.",
     "category": "portfolio",
     "claims": [
-      "The medflow-africa project implements a structured workflow from four CSV imports to verified action briefs.",
-      "Imported files validate inventory balances, check safety stock policies, and isolate errors before prediction.",
-      "The system calculates 7, 14, and 30-day stock-out risks and proposes expiry-safe redistribution options.",
-      "Reviewers can accept, edit, or reject proposed transfers with mandatory notes.",
-      "The workflow compiles a thirteen-section supply brief and separate escalation draft for manual review."
+      "MedFlow Africa parses four CSV files covering facilities, medicines, inventory balances, and pending orders.",
+      "Uploads undergo validation checks for date formats, numeric thresholds, and reference integrity.",
+      "Failed records are quarantined into a downloadable error file while protecting existing datasets from corruption.",
+      "Verified datasets populate district overviews and risk models without direct facility database connections."
     ],
     "hashtags": [
-      "#DataAnalytics",
-      "#DecisionSupport",
-      "#ReportingAutomation",
-      "#SupplyChain"
+      "#SupplyChain",
+      "#DataQuality",
+      "#Operations",
+      "#Logistics"
     ],
     "invites_response": false,
     "primary_source_url": "https://github.com/alumond/medflow-africa",
     "supporting_source_urls": [
-      "https://github.com/alumond/medflow-africa/blob/main/README.md"
+      "https://github.com/alumond/medflow-africa/blob/main/README.md",
+      "https://github.com/alumond/medflow-africa/blob/main/app/main.py"
     ],
-    "target_audience": "prospective clients who need decision-ready analytics",
-    "topic": "Tracing essential medicine supply decisions from raw CSV uploads to verified action briefs",
-    "visual_prompt": "Authentic project screenshot showing the district overview interface of the medflow-africa application at https://github.com/alumond/medflow-africa/blob/main/docs/screenshots/01-district-overview.png. Capture app screens at high resolution to ensure clear data visuals and readable key labels.\nRequired visual direction: Preserve the highest native image quality. Capture app screens at 3x pixel density, normally 4800x3360 lossless PNG. Use imagegen at its highest available native quality. Never upscale small images or use lossy recompression. Check sharp edges and text at full size and readable key labels at phone size. Polished editorial graphics and clear data visuals with a strong complete title, generous spacing, short readable captions, and a concrete connection to the post. Codex-generated images must use relevant symbols, icons and diagrams to explain the idea. Give these visuals enough space to be understood at phone size. Keep text to a short title, labels and brief captions. Reject paragraphs in boxes and layouts where icons are only small decorations around text. For workflow posts, visualize the actual workflow discussed in the post: inputs, ordered steps, decisions, handoffs, relevant revision or failure paths, and outputs. Use a process map for sequential steps, a decision flow for branching logic, or swimlanes when ownership across people and tools matters. Show only steps and connections supported by the post and its evidence; label proposed workflows as proposed. Use real portfolio screenshots where relevant and label illustrative data explicitly. Every image must be visually inspected at phone size. Avoid: sketches and hand-drawn illustrations, model drawings and wireframes, generic AI artwork and decorative stick figures, internal drafting notes or placeholder text in artwork, truncated headlines and unlabeled decorative charts, dark 3D boardroom scenes by default, unlabeled abstract metaphors, unreadable tiny UI text, misspelled generated text, neon-by-default, glowing brains and circuit-board cliches, robot faces and generic AI imagery, sparse skeleton diagrams, text-only quote cards, paragraphs in boxes with only decorative icons, synthetic photorealism.",
+    "target_audience": "founders and operations leaders",
+    "topic": "Tracing how supply inventory data moves from raw files to verified district insights",
+    "visual_prompt": "Authentic project screenshot from https://github.com/alumond/medflow-africa/blob/main/docs/screenshots/01-district-overview.png showing the district overview dashboard with inventory levels, stock-out risk indicators, and supply monitoring data.\nRequired visual direction: Preserve the highest native image quality. Capture app screens at 3x pixel density, normally 4800x3360 lossless PNG. Use imagegen at its highest available native quality. Never upscale small images or use lossy recompression. Check sharp edges and text at full size and readable key labels at phone size. Polished editorial graphics and clear data visuals with a strong complete title, generous spacing, short readable captions, and a concrete connection to the post. Codex-generated images must use relevant symbols, icons and diagrams to explain the idea. Give these visuals enough space to be understood at phone size. Keep text to a short title, labels and brief captions. Reject paragraphs in boxes and layouts where icons are only small decorations around text. For workflow posts, visualize the actual workflow discussed in the post: inputs, ordered steps, decisions, handoffs, relevant revision or failure paths, and outputs. Use a process map for sequential steps, a decision flow for branching logic, or swimlanes when ownership across people and tools matters. Show only steps and connections supported by the post and its evidence; label proposed workflows as proposed. Use real portfolio screenshots where relevant and label illustrative data explicitly. Every image must be visually inspected at phone size. Avoid: sketches and hand-drawn illustrations, model drawings and wireframes, generic AI artwork and decorative stick figures, internal drafting notes or placeholder text in artwork, truncated headlines and unlabeled decorative charts, dark 3D boardroom scenes by default, unlabeled abstract metaphors, unreadable tiny UI text, misspelled generated text, neon-by-default, glowing brains and circuit-board cliches, robot faces and generic AI imagery, sparse skeleton diagrams, text-only quote cards, paragraphs in boxes with only decorative icons, synthetic photorealism.",
     "visual_style": "project_screenshot"
   },
   "status": "pending_image"
