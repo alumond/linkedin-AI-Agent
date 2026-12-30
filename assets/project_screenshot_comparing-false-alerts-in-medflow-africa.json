@@ -1,0 +1,35 @@
+{
+  "provider": "project_screenshot",
+  "review_status": "passed",
+  "topic": "Comparing false alerts in MedFlow Africa",
+  "draft_sha256": "4619334443fea1ab6558dc733911277631b64b5b6d5c9ff9853d46e394e17d5d",
+  "asset_sha256": "1f38bb2bdcca1eee2b1f9a1b5e982f0e49b3e8f8ce696d3df88779343dafaf3c",
+  "source_sha256": "1f38bb2bdcca1eee2b1f9a1b5e982f0e49b3e8f8ce696d3df88779343dafaf3c",
+  "capture_method": "running_app",
+  "project_repository": "https://github.com/alumond/medflow-africa",
+  "source_repository": "https://github.com/alumond/medflow-africa",
+  "source_commit_sha": "53026de0addfaa6d269899e23cac87d3842236db",
+  "source_url": "https://github.com/alumond/medflow-africa/commit/53026de0addfaa6d269899e23cac87d3842236db",
+  "source_worktree_clean": true,
+  "capture_url": "http://127.0.0.1:8938/#ai",
+  "captured_at": "2026-12-02T07:13:46.914161+00:00",
+  "reviewed_at": "2026-12-02T07:19:23.710901+00:00",
+  "prompt": "Capture the unmodified MedFlow Africa Model performance page at #ai from clean public commit 53026de0addfaa6d269899e23cac87d3842236db. Open Method & limitations, then Inspect model performance; preserve the default 14-day view. Use a 1600x1120 CSS viewport at native 3x density, producing an original 4800x3360 PNG. Wait for fonts and synthetic data to load. Preserve all source labels and values. No generated interface, redrawing, retouching, cropping, upscaling or lossy recompression.",
+  "alt_text": "MedFlow Africa Model performance screen: 14-day synthetic recall 100%, precision 37.2%, PR-AUC 0.590 and Brier 0.0111, followed by a validation table. The post compares pooled results across three horizons. Open the image for small labels.",
+  "pixel_width": 4800,
+  "pixel_height": 3360,
+  "viewport": {
+    "width": 1600,
+    "height": 1120
+  },
+  "device_scale_factor": 3,
+  "visual_signature": "200620068800800e900e00028002190899999998880692003283b2a696a6c180",
+  "review_notes": [
+    "Inspected the original 4800x3360 PNG and a separate 390-pixel-wide phone preview. The Model performance title and large figures are identifiable at phone size; detailed labels and the validation table need opening the image. Full-resolution text and edges are sharp.",
+    "Captured the unmodified app at a verified clean public commit after fonts and data loaded. Original PNG bytes are preserved. External AI was disabled; no interface was generated or redrawn.",
+    "The capture shows the 14-day synthetic holdout metrics and the separate validation comparison table. Lower-page sections continue beyond the viewport. It does not display the pooled false-positive counts quoted in the post; these are verified against the evaluation artifact.",
+    "Post and alt text explicitly distinguish the screenshot horizon from pooled 7-, 14- and 30-day test observations. Counts are not represented as distinct real incidents or clinical performance.",
+    "Compared against all 42 publication records and a contact sheet of all 24 available unique recorded image paths, with historical hashes verified. This genuine model-performance view differs from the earlier dashboards, diagrams and unused Supply brief/Data quality proposals. Exact and perceptual reuse checks passed.",
+    "This visual review is bound only to the corrected local draft. The original queued text remains uncorrected and has no passing review record. Owner approval is still required."
+  ]
+}
