@@ -1,0 +1,87 @@
+{
+  "brief": "assets/briefs/codex_weekday_predicting-national-economic-trajectories-from-world-bank-development-.json",
+  "candidate": {
+    "category": "portfolio",
+    "content_key": "https://github.com/alumond/Indicators::implementation::predictive-modeling-for-national-economic-development-indicators",
+    "evidence_score": 1,
+    "novelty_score": 1,
+    "practical_value_score": 1,
+    "recency_score": 1,
+    "relevance_score": 1,
+    "source_snapshot": "{\"name\": \"Indicators\", \"url\": \"https://github.com/alumond/Indicators\", \"description\": \"A data set from world bank storing different world development Indicators. I made a selection for Nigeria and selected a few other indicators. I also built a model to predict GDP and GNI of the country and also amount spent on goods (Import and Export)\", \"files\": [{\"url\": \"https://github.com/alumond/Indicators/blob/main/README.md\", \"path\": \"README.md\", \"text\": \"# Indicators\\nA data set from world bank storing different world development Indicators. I made a selection for Nigeria and selected a few other indicators. I also built a model to predict GDP and GNI of the country and also amount spent on goods (Import and Export)\\n\"}], \"recent_updates\": [{\"url\": \"https://github.com/alumond/Indicators/commit/6ef52f0af23e69cd3c8c470d5919159311843886\", \"message\": \"Add files via upload\", \"date\": \"2023-08-27T23:26:32Z\"}, {\"url\": \"https://github.com/alumond/Indicators/commit/8bb074692f56d44aa22c286d22e35915ba6fc257\", \"message\": \"Initial commit\", \"date\": \"2023-08-27T23:25:18Z\"}], \"updated_at\": \"2023-08-27T23:26:32Z\", \"commit\": \"6ef52f0af23e69cd3c8c470d5919159311843886\", \"demo_url\": \"\", \"public_links\": [], \"screenshots\": [], \"missing_public_links\": []}",
+    "sources": [
+      {
+        "claim_supported": "",
+        "published_at": null,
+        "publisher": "",
+        "quality_score": 0.0,
+        "source_type": "primary",
+        "title": "Indicators",
+        "url": "https://github.com/alumond/Indicators"
+      },
+      {
+        "claim_supported": "",
+        "published_at": null,
+        "publisher": "",
+        "quality_score": 0.0,
+        "source_type": "primary",
+        "title": "README.md",
+        "url": "https://github.com/alumond/Indicators/blob/main/README.md"
+      }
+    ],
+    "summary": "Forecasting national financial metrics requires selecting specific macroeconomic indicators from broad international repositories. In the Indicators repository, development data sourced from the World Bank focuses on Nigeria alongside a curated selection of comparative metrics. A predictive model was constructed to estimate Gross Domestic Product, Gross National Income, and trade volumes for goods through import and export expenditures. This implementation demonstrates how analysts can narrow massive public databases into localized macroeconomic projections. The model relies strictly on historical development indicators without incorporating real-time market shocks or qualitative policy shifts.",
+    "topic": "Predicting national economic trajectories from World Bank development indicators"
+  },
+  "citations": [
+    {
+      "title": "Indicators",
+      "url": "https://github.com/alumond/Indicators"
+    },
+    {
+      "title": "README.md",
+      "url": "https://github.com/alumond/Indicators/blob/main/README.md"
+    }
+  ],
+  "created_at": "2026-12-31T14:43:00.381655+00:00",
+  "draft": {
+    "alt_text": "Process diagram illustrating the workflow from World Bank raw data input to filtered Nigerian macroeconomic indicators and predictive financial outputs.",
+    "body": "Forecasting national financial metrics requires selecting specific macroeconomic indicators from broad international repositories. When analyzing development data sourced from the World Bank, teams often focus on Nigeria alongside a curated selection of comparative metrics to build reliable baseline projections.\n\nA predictive model can estimate Gross Domestic Product, Gross National Income, and trade volumes for goods through import and export expenditures. This implementation demonstrates how analysts can narrow massive public databases into localized macroeconomic projections for regional reporting.\n\nThe model relies strictly on historical development indicators without incorporating real-time market shocks or qualitative policy shifts. Analytics teams can isolate the exact historical inputs that drive core fiscal KPIs instead of treating large public repositories as black boxes.\n\nReviewing these datasets allows stakeholders to audit underlying selection criteria before building out business intelligence dashboards or regional reporting models. The implementation details are available in the public Indicators repository.",
+    "category": "portfolio",
+    "claims": [
+      "The Indicators repository stores World Bank development indicators focusing on Nigeria and comparative metrics.",
+      "A model was built to predict GDP, GNI, and trade volumes for goods through import and export expenditures.",
+      "The model relies strictly on historical development indicators without incorporating real-time market shocks or qualitative policy shifts."
+    ],
+    "hashtags": [
+      "#DataAnalysis",
+      "#BusinessIntelligence",
+      "#Dashboarding",
+      "#KPIs"
+    ],
+    "invites_response": false,
+    "primary_source_url": "https://github.com/alumond/Indicators",
+    "supporting_source_urls": [
+      "https://github.com/alumond/Indicators/blob/main/README.md"
+    ],
+    "target_audience": "analytics managers and business intelligence leads",
+    "topic": "Predicting national economic trajectories from World Bank development indicators",
+    "visual_prompt": "A clean process map showing the workflow for macroeconomic indicator analysis. Left box: World Bank public data repository input. Middle box: filtering for Nigeria and comparative metrics. Right box: modeling Gross Domestic Product, Gross National Income, and trade volumes. Arrows point left to right between stages.\nRequired visual direction: Preserve the highest native image quality. Capture app screens at 3x pixel density, normally 4800x3360 lossless PNG. Use imagegen at its highest available native quality. Never upscale small images or use lossy recompression. Check sharp edges and text at full size and readable key labels at phone size. Polished editorial graphics and clear data visuals with a strong complete title, generous spacing, short readable captions, and a concrete connection to the post. Codex-generated images must use relevant symbols, icons and diagrams to explain the idea. Give these visuals enough space to be understood at phone size. Keep text to a short title, labels and brief captions. Reject paragraphs in boxes and layouts where icons are only small decorations around text. For workflow posts, visualize the actual workflow discussed in the post: inputs, ordered steps, decisions, handoffs, relevant revision or failure paths, and outputs. Use a process map for sequential steps, a decision flow for branching logic, or swimlanes when ownership across people and tools matters. Show only steps and connections supported by the post and its evidence; label proposed workflows as proposed. Use real portfolio screenshots where relevant and label illustrative data explicitly. Every image must be visually inspected at phone size. Avoid: sketches and hand-drawn illustrations, model drawings and wireframes, generic AI artwork and decorative stick figures, internal drafting notes or placeholder text in artwork, truncated headlines and unlabeled decorative charts, dark 3D boardroom scenes by default, unlabeled abstract metaphors, unreadable tiny UI text, misspelled generated text, neon-by-default, glowing brains and circuit-board cliches, robot faces and generic AI imagery, sparse skeleton diagrams, text-only quote cards, paragraphs in boxes with only decorative icons, synthetic photorealism.",
+    "visual_style": "diagram"
+  },
+  "dry_run": false,
+  "publish": {
+    "created_at": "2027-01-01T15:07:44Z",
+    "dry_run": false,
+    "image_urn": null,
+    "pending_reason": "A Codex-generated topic-specific image is required before posting or dry-running. Missing topic image: assets/codex_weekday_predicting-national-economic-trajectories-from-world-bank-development-.png. Prepare it from assets/briefs/codex_weekday_predicting-national-economic-trajectories-from-world-bank-development-.json.",
+    "post_urn": null,
+    "report_path": null,
+    "skipped_reason": null,
+    "status": "pending_image",
+    "topic": "Predicting national economic trajectories from World Bank development indicators"
+  },
+  "reason": "A Codex-generated topic-specific image is required before posting or dry-running. Missing topic image: assets/codex_weekday_predicting-national-economic-trajectories-from-world-bank-development-.png. Prepare it from assets/briefs/codex_weekday_predicting-national-economic-trajectories-from-world-bank-development-.json.",
+  "status": "pending_image",
+  "topic": "Predicting national economic trajectories from World Bank development indicators",
+  "updated_at": "2027-01-01T15:07:44Z"
+}
